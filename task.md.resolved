@@ -1,0 +1,8 @@
+# Task: Corrupted File Recovery
+
+- [x] Investigate missing/corrupted files <!-- id: 14 -->
+- [x] Create clean `app.py` in artifact dir <!-- id: 15 -->
+- [/] Create clean `index.html` in artifact dir <!-- id: 16 -->
+- [/] Create clean `style.css` in artifact dir <!-- id: 17 -->
+- [ ] Copy files to target directory <!-- id: 18 -->
+- [ ] Verify fix <!-- id: 19 -->
